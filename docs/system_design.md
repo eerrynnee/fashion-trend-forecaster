@@ -24,7 +24,6 @@ We measure what 22 years of data can show: the gap between one peak of a style a
 - Plain "jeans" is a **control**: always popular, no cycle expected.
 - The range ends in December 2025 because the 2026 data jumped for every item at once in our first downloads (a measurement change, not fashion); including it would also make 2026 the 100 mark and squash every earlier month.
 - Google scales each download to its own maximum. Every feature is a ratio of the style's own values, so the scale does not matter, and cutting a series at a cutoff changes nothing.
-- **Scope change.** The project first used 33 mixed fashion items. Because Google Trends mixed garments with trend codewords ("y2k", "barbiecore"), we narrowed the scope to jeans styles. The code is the same; only the item list in `src/config.py` changed. The feature set and the direction rules were chosen during the 33-item version and kept unchanged for jeans, so they were not tuned on the jeans data.
 
 ## 3. Labels (`src/autolabel.py`, `docs/labelling_guide.md`)
 
