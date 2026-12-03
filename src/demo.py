@@ -1,13 +1,6 @@
-"""Live demo: one item in, forecast + explanation out.
+"""Demo: forecast one style (or a new Google Trends CSV) and explain the result.
 
-Examples (from the repo root):
-    python -m src.demo flare_jeans                      forecast from the latest data (Dec 2025)
-    python -m src.demo flare_jeans --cutoff 2020-12     pretend it is Dec 2020, then show what really happened
-    python -m src.demo --csv path/to/new_item.csv       any new Google Trends CSV (e.g. a term from the audience)
-
-The classifier is trained only on data up to the cutoff. When the item is one of
-one of our items, its own months are left out of training, so its answer is derived, not
-looked up.
+Run: python -m src.demo flare_jeans [--cutoff 2020-12] | --csv path/to/file.csv
 """
 import argparse
 import os

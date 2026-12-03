@@ -1,20 +1,8 @@
-"""Simple baselines the system is compared against. None of these learn anything
-beyond a count or a fixed threshold.
-
-Stage classifier baselines
-  majority_stage      always predicts the most common stage in the training data
-  slope_rule_stage    a fixed if/else on the 12-month change and the current level
-
-Forecast baselines (used in backtest.py)
-  persistence_direction   "the next 12 months move like the last 12"
-  fixed_gap_window        "it comes back at the usual gap after its last peak"
-"""
+"""Simple baselines: majority stage, slope rule, persistence and fixed gap."""
 import numpy as np
 
 from src.features import FEATURES
 
-# Thresholds were set to the best simple values on the full data, which flatters this
-# baseline: the comparison with k-NN is therefore conservative.
 FLAT_SLOPE = 0.005   # change of less than 0.5% of the item's best level per month counts as flat
 HIGH_LEVEL = 0.75    # a flat item in the top quarter of its range so far is treated as at its Peak
 

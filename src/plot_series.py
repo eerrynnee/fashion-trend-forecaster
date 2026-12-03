@@ -1,16 +1,6 @@
-"""Plot every item's Google Trends curve.
+"""Plot each style's curve with its dormant line and stage colours.
 
-Input : data/processed/series.csv  (made by load_data)
-        data/labels/labels.csv     (optional; made by autolabel) -> stages shaded in colour
-Output: results/figures/all_items_grid.png       one small chart per item
-        results/figures/series_<slug>.png         one large chart per item
-
-Each large chart shows the raw monthly values (gray), the curve the labelling rules
-read (dark line: 3-month average, or the yearly average for seasonal items), the
-dormant line (dashed) and, once labels exist, the stage of every month as a coloured band.
-
-Run from the repo root:
-    python -m src.plot_series
+Run: python -m src.plot_series
 """
 import os
 

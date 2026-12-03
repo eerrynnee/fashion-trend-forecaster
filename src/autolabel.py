@@ -1,11 +1,6 @@
-"""Assign a lifecycle stage to every month of every item, using the rules in
-docs/labelling_guide.md (v1.1). The rules are applied with hindsight: they look at
-the whole curve, including months after the one being labelled.
+"""Label every month of every style as Rising, Peak, Declining or Dormant using the rules in docs/labelling_guide.md.
 
-Output: data/labels/labels.csv   (slug, start, end, stage, notes) -- one row per segment
-
-Run from the repo root:
-    python -m src.autolabel
+Run: python -m src.autolabel
 """
 import os
 
@@ -56,7 +51,7 @@ def label_series(x):
         if nxt == "Peak" and prev != "Peak":
             fill = ["Rising"] * len(seg)
         elif prev == "Peak" and nxt != "Peak":
-            # falls from the peak; if it then climbs back up before the end, split at the low point
+            # after a peak: Declining, split at the low point if it climbs again
             if nxt is None and seg[-1] > seg.min() * 1.5:
                 cut = int(np.argmin(seg))
                 fill = ["Declining"] * cut + ["Rising"] * (len(seg) - cut)
@@ -69,9 +64,7 @@ def label_series(x):
             # a short bump that never became a peak stays inside the Dormant stretch
             fill = ["Dormant"] * len(seg)
         else:
-            # between Dormant / start / end with no Peak next to it:
-            # up to the highest point = Rising, after it = Declining,
-            # unless it ends the series still going up
+            # no Peak nearby: Rising up to the highest point, Declining after
             top = int(np.argmax(seg))
             if nxt is None and top == len(seg) - 1:
                 fill = ["Rising"] * len(seg)

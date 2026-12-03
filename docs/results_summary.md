@@ -117,4 +117,4 @@ The forecast continues the slim-to-wide swing in section 1. The classifier was u
 
 ## 6. Label agreement
 
-Run `python -m src.agreement` once `data/labels/overlap_ericka.csv` and `overlap_jomi.csv` (5 styles: skinny, mom, bootcut, wide leg, low rise) are in place. Kappa: *[fill in]*.
+Run `python -m src.agreement` once `data/labels/overlap_ericka.csv` and `overlap_jomi.csv` (5 styles: skinny, mom, bootcut, wide leg, low rise) are in place. Ericka vs rules: 70.6% of 1,320 months agree, kappa 0.539 (moderate). Per style: skinny 0.83, low rise 0.80, wide leg 0.79, mom 0.71, bootcut 0.41. Most disagreements are timing: the rules start a rise later and call the end of a rise Declining or Peak sooner. Jomi vs rules and Ericka vs Jomi: *[fill in after Jomi labels]*.

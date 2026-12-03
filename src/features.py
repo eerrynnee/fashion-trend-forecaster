@@ -1,15 +1,6 @@
-"""Turn each item-month into 8 numbers that describe the shape of the curve so far.
+"""Turn each style-month into 8 features computed from past months only.
 
-Every feature uses ONLY the months up to and including the month being described,
-so the classifier never sees the future. Every feature is a ratio to the item's own
-values, so it does not matter how Google scaled the series: cutting the series at a
-cutoff and re-scaling it to 0-100 gives exactly the same features.
-
-Output: data/processed/features.csv
-        slug, month, <8 features>, stage
-
-Run from the repo root (after autolabel):
-    python -m src.features
+Run: python -m src.features
 """
 import os
 
@@ -61,11 +52,7 @@ def features_at(x, t):
 
 
 def build_features(series, labels_by_month=None, months=None):
-    """Feature rows for every item and every usable month.
-
-    series:          {slug: np.array}
-    labels_by_month: optional DataFrame (slug, month, stage) to attach the label
-    """
+    """Feature rows for every style and usable month, with the stage label if given."""
     months = months or all_months()
     lab = None
     if labels_by_month is not None:

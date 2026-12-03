@@ -1,30 +1,6 @@
-"""Backtest: pretend it is December 2015 / 2018 / 2020, forecast with only the data
-known then, and score the forecasts against what really happened afterwards.
-The main split is December 2020: learn from 2004-2020, check against 2021-2025.
+"""Backtest: cut the data at Dec 2015, 2018 and 2020, forecast with only the past, and score against what happened next.
 
-At each cutoff:
-  - every series is cut at the cutoff (nothing after it is used);
-  - labels for training are made from the cut series, and the last 12 months
-    before the cutoff are left out of training (their labels are not settled yet);
-  - k-NN is trained, k is chosen by inner cross-validation, and gap statistics are
-    computed from the cut series;
-  - every item gets a forecast from the rule engine.
-
-Scored against the real data after the cutoff:
-  direction   'up' / 'flat' / 'down': average of the next 12 months vs the last 12
-              months (+-10% counts as flat). Baseline: persistence (the last 12 months
-              vs the 12 before). Cutoffs 2008-2011 were used to set the direction rules
-              (development set); only 2012 onwards are reported as test results.
-  revival     for items that had peaked before the cutoff: does a new peak, at least
-              half as high as the last one, come after the cutoff (up to 2025-12)?
-              A predicted window is a hit if that peak falls inside it (+-6 months).
-              Baseline: fixed gap (window = last peak + usual gap quartiles).
-
-Outputs (results/tables): backtest_<year>.csv, backtest_summary.csv,
-  direction_all_cutoffs.csv, test_cases.csv;  figure: direction_by_cutoff.png
-
-Run from the repo root:
-    python -m src.backtest
+Run: python -m src.backtest
 """
 import os
 

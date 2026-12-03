@@ -1,19 +1,16 @@
-# Shared settings: every script imports from here.
+# Shared settings used by every script.
 
-# Jeans styles studied (one Google Trends search term each, saved as data/raw/<slug>.csv).
-# Chosen with the keyword selector rules in docs/keyword_selection.md.
+# Jeans styles studied: one Google Trends term each, saved as data/raw/<slug>.csv.
 ITEMS = [
-    # downloaded first
-    "bootcut_jeans", "flare_jeans", "low_rise_jeans", "skinny_jeans",
+        "bootcut_jeans", "flare_jeans", "low_rise_jeans", "skinny_jeans",
     "mom_jeans", "jeggings", "boyfriend_jeans",
-    # added when the scope was narrowed to jeans
-    "wide_leg_jeans", "straight_leg_jeans", "baggy_jeans", "high_waisted_jeans",
+        "wide_leg_jeans", "straight_leg_jeans", "baggy_jeans", "high_waisted_jeans",
     "barrel_jeans", "cargo_jeans", "ripped_jeans",
-    # control: always popular, no cycle expected
+    # control term: always popular
     "jeans",
 ]
 
-# Hand-labelled by both of us, separately, to check the labelling rules (src/agreement.py)
+# Styles hand-labelled to check the labelling rules
 OVERLAP_ITEMS = ["skinny_jeans", "mom_jeans", "bootcut_jeans", "wide_leg_jeans", "low_rise_jeans"]
 
 STAGES = ["Rising", "Peak", "Declining", "Dormant"]
@@ -21,8 +18,7 @@ STAGES = ["Rising", "Peak", "Declining", "Dormant"]
 START_MONTH = "2004-01"
 END_MONTH = "2025-12"
 
-# Backtest cutoffs: the system sees only data up to the cutoff and forecasts what comes after.
-# 2020-12 is the main split (train 2004-2020, check against 2021-2025).
+# Backtest cutoffs; 2020-12 is the main split (train 2004-2020, test 2021-2025).
 MAIN_CUTOFF = "2020-12"
 CUTOFFS = ["2015-12", "2018-12", "2020-12"]
 
@@ -34,10 +30,10 @@ LABELS_DIR = "data/labels"
 FIGURES_DIR = "results/figures"
 TABLES_DIR = "results/tables"
 
-# Extra cutoffs (every December) used only to check the 12-month direction forecast
+# Every December, used to check the 12-month direction forecast
 DIRECTION_CUTOFFS = [f"{y}-12" for y in range(2008, 2025)]
 
-# Named test cases: (slug, cutoff, category, what it tests). Fixed before running the backtest.
+# Test cases: (slug, cutoff, category, what it tests)
 TEST_CASES = [
     ("low_rise_jeans",     "2020-12", "normal",  "early-2000s style, long dormant, expected to return"),
     ("flare_jeans",        "2020-12", "normal",  "early-2000s style, expected to return"),

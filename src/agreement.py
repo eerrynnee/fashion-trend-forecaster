@@ -1,18 +1,6 @@
-"""Compare stage labels month by month and report Cohen's kappa.
+"""Compare hand labels with the rule labels (and with each other) month by month: agreement and Cohen's kappa.
 
-Compares, for the overlap items:
-  - each hand-labelled file in data/labels/ (overlap_ericka.csv, overlap_jomi.csv)
-    against the rule-based labels in data/labels/labels.csv
-  - the two hand-labelled files against each other, if both exist
-
-Kappa measures agreement beyond chance: 1 = perfect, 0 = no better than chance.
-Above 0.6 is usually read as substantial agreement.
-
-Output: results/tables/label_agreement.csv  (one row per comparison)
-        results/tables/label_disagreements.csv  (every month where two labellers differ)
-
-Run from the repo root:
-    python -m src.agreement
+Run: python -m src.agreement
 """
 import os
 

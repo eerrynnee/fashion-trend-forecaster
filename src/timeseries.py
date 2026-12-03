@@ -1,7 +1,4 @@
-"""Small helpers shared by the labelling, feature and cycle code.
-
-All series are 1-D numpy arrays of monthly Google Trends values, index 0 = 2004-01.
-"""
+"""Helpers for monthly series: month indexes, smoothing, seasonality and hilltops."""
 import os
 
 import numpy as np
@@ -58,9 +55,7 @@ def smooth_yearly(x):
 
 
 def seasonal_strength(x):
-    """(correlation, amplitude) of the part of the curve left after removing the yearly average.
-    correlation: how strongly each month repeats the same month one year earlier.
-    amplitude:   size of that yearly swing relative to the item's average level."""
+    """(correlation, amplitude) of the yearly up-and-down pattern."""
     x = np.asarray(x, dtype=float)
     resid = x - smooth_yearly(x)
     a, b = resid[12:], resid[:-12]
@@ -75,8 +70,7 @@ def is_seasonal(x):
 
 
 def label_curve(x):
-    """The curve the labelling rules are applied to: the 3-month average, or the
-    yearly average for seasonal items (the guide: label the trend under the bumps)."""
+    """Curve the labelling rules read: 3-month average, or yearly average if seasonal."""
     return smooth_yearly(x) if is_seasonal(x) else smooth_centered(x)
 
 
@@ -86,16 +80,7 @@ def dormant_line(s):
 
 
 def find_hilltops(s, require_after=True):
-    """Indices of hilltops in smoothed series s, following the labelling guide.
-
-    A hilltop is a point that is
-      1. above the dormant line,
-      2. the highest point within PEAK_WINDOW months on either side
-         (the first month of a flat top counts),
-      3. at least PEAK_RISE_RATIO x the lowest point in the PEAK_LOOKBACK months before it.
-    A hilltop in the final months only counts if the line has levelled off
-    (end-of-data rule), otherwise the series is still Rising.
-    """
+    """Indices of hilltops: above the dormant line, highest within +-18 months, and 1.5x the low before it."""
     n = len(s)
     line = dormant_line(s)
     tops = []

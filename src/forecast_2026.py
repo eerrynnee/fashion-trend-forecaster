@@ -1,15 +1,6 @@
-"""Forecast 2026 for every jeans style, using all data up to December 2025.
+"""Forecast 2026 for every style using data up to Dec 2025 (each style is left out of its own training).
 
-Unlike the backtest, these forecasts cannot be checked yet: they are the system's
-prediction for what comes next. For each style, the classifier is trained on the
-other styles only, so the style's own answer is derived, not looked up.
-
-Output: results/tables/forecast_2026.csv
-        slug, stage, confidence, direction (next 12 months), conclusion,
-        revival window, action, rules fired
-
-Run from the repo root:
-    python -m src.forecast_2026
+Run: python -m src.forecast_2026
 """
 import os
 

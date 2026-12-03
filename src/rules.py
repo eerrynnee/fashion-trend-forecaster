@@ -1,24 +1,4 @@
-"""Rule-based forecaster (the expert-system part), using forward chaining.
-
-Working memory is a dictionary of facts. Two components put facts in:
-  - the k-NN classifier:  stage, stage_confidence
-  - cycle analysis:       n_peaks, last_peak, months_since_peak, dormant_since_peak,
-                          own_gap, pooled gap quartiles, seasonal, ...
-  - the recent trend:     trend_direction (used only as a fallback)
-
-Forward chaining: the engine repeatedly looks for a rule whose conditions are all
-true and that has not fired yet, fires it (adds its conclusions as new facts),
-and starts again, until no rule can fire. Rules are tried in the order listed, so
-an earlier rule wins when two rules would set the same fact: a fact, once set,
-is never overwritten. Every rule that fires is written to the trace, which is the
-explanation shown to the user.
-
-Final facts the rest of the system reads:
-  direction       'up' | 'flat' | 'down'  over the next 12 months
-  conclusion      one-line verdict
-  revival_window  (first month index, last month index) or None
-  action          suggestion for a fashion business
-"""
+"""Rule-based forecaster using forward chaining. Facts from the k-NN and cycle analysis go in; direction, conclusion, revival window and action come out."""
 import pandas as pd
 
 
@@ -37,9 +17,7 @@ def has(name):
     return lambda f: f.get(name) is not None
 
 
-# ---------------------------------------------------------------------------
-# The rule base. Order matters: earlier rules have priority.
-# ---------------------------------------------------------------------------
+# Rule base: earlier rules have priority.
 RULES = [
     # --- guard: an item with almost no searches cannot be judged
     Rule("R0 too little data",
@@ -116,7 +94,7 @@ RULES = [
          "it rises every year at this time, but its 3-year trend is not going up"),
 
     # --- stage -> direction (when the classifier is trusted).
-    # These were set on the development cutoffs (Dec 2008-2011) only; see docs/system_design.md.
+    # Set on the development cutoffs (Dec 2008-2011) only.
     Rule("R11 rising",
          [("stage is Rising", lambda f: f["stage"] == "Rising"),
           ("classifier is trusted", lambda f: not f["uncertain"]),

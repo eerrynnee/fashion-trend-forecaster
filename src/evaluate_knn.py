@@ -1,20 +1,6 @@
-"""Evaluate the k-NN stage classifier with leave-one-item-out cross-validation.
+"""Evaluate the k-NN stage classifier with leave-one-item-out cross-validation and compare it with the baselines.
 
-For each item:
-  1. hold that item out completely (the classifier never sees any of its months);
-  2. choose k using only the other items (inner 4-fold split by item);
-  3. train on the other items and predict every month of the held-out item.
-Then compare with the baselines on exactly the same months.
-
-Outputs (results/tables, results/figures):
-  knn_scores.csv           accuracy and macro-F1 per method, F1 per stage
-  knn_chosen_k.csv         the k picked in each fold
-  knn_predictions.csv      every prediction, for the error analysis
-  knn_confusion.csv        confusion matrix of our k-NN
-  confusion_knn.png, confusion_slope_rule.png
-
-Run from the repo root (after features):
-    python -m src.evaluate_knn
+Run: python -m src.evaluate_knn
 """
 import os
 

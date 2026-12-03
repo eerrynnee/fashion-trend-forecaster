@@ -1,9 +1,6 @@
-"""Run the whole pipeline in order, from the raw CSVs to every result.
+"""Run the whole pipeline, from the raw CSVs to every result.
 
-    python -m src.run_all
-
-Takes about 1-2 minutes. Every output in data/processed, data/labels/labels.csv
-and results/ is recreated.
+Run: python -m src.run_all
 """
 import time
 

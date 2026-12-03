@@ -1,10 +1,6 @@
-"""Read the raw Google Trends CSVs and combine them into one long table.
+"""Read the Google Trends CSVs in data/raw and combine them into data/processed/series.csv.
 
-Input : data/raw/<slug>.csv  (one file per item, downloaded by hand)
-Output: data/processed/series.csv  with columns: slug, month, value
-
-Run from the repo root:
-    python -m src.load_data
+Run: python -m src.load_data
 """
 import os
 
@@ -17,8 +13,7 @@ EXPECTED_MONTHS = len(pd.period_range(config.START_MONTH, config.END_MONTH, freq
 
 
 def find_header_row(path):
-    """Google Trends puts a few text lines (e.g. 'Category: All categories')
-    above the real header. Return the index of the header line."""
+    """Index of the header line (Google Trends may add text lines above it)."""
     with open(path, encoding="utf-8-sig") as f:
         for i, line in enumerate(f):
             first_cell = line.split(",")[0].strip().strip('"').lower()
@@ -42,11 +37,10 @@ def read_trends_csv(path):
 
     df["month"] = pd.to_datetime(df["date"]).dt.strftime("%Y-%m")
 
-    # Monthly data has one row per month already; if a file came out weekly,
-    # this averages the weeks into months so every item has the same shape.
+    # average weekly rows into months (monthly files are unchanged)
     df = df.groupby("month", as_index=False)["value"].mean()
 
-    # Keep only the study window (2004-01 to 2025-12)
+    # Keep 2004-01 to 2025-12 only
     df = df[(df["month"] >= config.START_MONTH) & (df["month"] <= config.END_MONTH)]
     return df
 

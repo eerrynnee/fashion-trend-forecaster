@@ -1,8 +1,4 @@
-"""Glue between the parts: classifier -> facts -> rules -> forecast.
-
-  train_classifier(series, cutoff)  k-NN trained only on what was known at the cutoff
-  forecast_item(x_past, model, pooled)  stage + cycle facts + forward chaining
-"""
+"""Connect the parts: k-NN stage -> cycle facts -> rules -> forecast."""
 import numpy as np
 import pandas as pd
 
@@ -20,9 +16,7 @@ LABEL_SETTLE = 12   # labels for the last 12 months before a cutoff are not trus
 
 
 def training_rows(series_past):
-    """Feature rows + stage labels using only the data in series_past.
-    The labels are made by the same rules, applied to the cut series, so they
-    cannot use anything after the cutoff."""
+    """Feature rows and labels made only from data before the cutoff."""
     months = all_months()
     rows = []
     for slug, x in series_past.items():

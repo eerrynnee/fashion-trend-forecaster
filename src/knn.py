@@ -1,14 +1,4 @@
-"""k-nearest-neighbours classifier, written with numpy only (the core technique).
-
-How it works:
-  fit(X, y)   remember the training rows, and the mean and standard deviation of
-              each feature so every feature is put on the same scale (z-scores).
-  predict(X)  for each new row, measure the Euclidean distance to every training
-              row, take the k closest, and let them vote. The stage with the most
-              votes wins; its share of the votes is the confidence.
-  Ties        if two stages get the same number of votes, the stage whose
-              neighbours are closer in total wins.
-"""
+"""k-nearest-neighbours classifier (numpy only): z-scores, Euclidean distance, majority vote, ties go to the closer stage."""
 import numpy as np
 
 
@@ -32,8 +22,7 @@ class KNNClassifier:
         return (np.asarray(X, dtype=float) - self.mean_) / self.std_
 
     def neighbours(self, X, k=None, chunk=2000):
-        """Indices and distances of the k nearest training rows for each row of X,
-        sorted nearest first. Works in chunks so memory stays small."""
+        """Indices and distances of the k nearest training rows, nearest first."""
         k = min(k or self.k, len(self.X_))
         Z = self._scale(X)
         idx_out, dist_out = [], []

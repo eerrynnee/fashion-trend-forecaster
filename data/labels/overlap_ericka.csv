@@ -1,0 +1,15 @@
+slug,start,end,stage,notes
+skinny_jeans,2004-01,2005-12,Dormant,low and flat until 2005
+skinny_jeans,2006-01,2011-12,Rising,goes up until 2009; still climbing to the top
+skinny_jeans,2012-01,2013-12,Peak,top around 2012-2013
+skinny_jeans,2014-01,2025-12,Declining,goes down until 2024; 2025 kept as Declining
+mom_jeans,2004-01,2015-12,Dormant,low and flat until 2015
+mom_jeans,2016-01,2025-12,Rising,goes up until 2025-2026; top around 2026 = still rising at end of data
+bootcut_jeans,2004-01,2009-12,Dormant,low and flat until 2009
+bootcut_jeans,2010-01,2019-12,Rising,goes up until 2020
+bootcut_jeans,2020-01,2021-12,Peak,top around 2020-2021
+bootcut_jeans,2022-01,2025-12,Declining,goes down until 2025
+wide_leg_jeans,2004-01,2016-12,Dormant,low and flat until 2016
+wide_leg_jeans,2017-01,2025-12,Rising,goes up until 2026 = still rising at end of data
+low_rise_jeans,2004-01,2018-12,Dormant,low and flat until 2018
+low_rise_jeans,2019-01,2025-12,Rising,goes up until 2026 = still rising at end of data

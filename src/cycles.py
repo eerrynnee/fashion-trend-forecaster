@@ -1,14 +1,6 @@
-"""Cycle analysis: find each item's peaks and measure the gaps between them.
+"""Find each style's peaks, the gaps between them, and the cycle facts used by the rules.
 
-Two uses:
-  1. Research question (objective 4): over the full 2004-2025 data, how many
-     months pass between one peak of an item and the next?  -> revival_gaps.csv
-  2. Facts for the rule engine at a given month: what has happened to the item
-     SO FAR (past data only): its confirmed peaks, how long since the last one,
-     whether it went dormant after it, and the usual gap length.
-
-Run from the repo root (after autolabel):
-    python -m src.cycles
+Run: python -m src.cycles
 """
 import os
 
