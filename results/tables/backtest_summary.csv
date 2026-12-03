@@ -1,0 +1,5 @@
+cutoff,items,direction_accuracy,persistence_accuracy,system_revival_predictions,system_revival_hits,system_revival_precision,system_actual_revivals,system_revival_recall,fixed_gap_revival_predictions,fixed_gap_revival_hits,fixed_gap_revival_precision,fixed_gap_actual_revivals,fixed_gap_revival_recall,system_median_timing_error
+2015-12,15,0.533,0.6,3,0,0.0,7,0.0,7,1,0.143,7,0.143,
+2018-12,15,0.467,0.533,1,0,0.0,4,0.0,4,0,0.0,4,0.0,
+2020-12,15,0.667,0.8,4,0,0.0,3,0.0,2,0,0.0,3,0.0,
+all main cutoffs,45,0.556,0.644,8,0,0.0,14,0.0,13,1,0.077,14,0.071,

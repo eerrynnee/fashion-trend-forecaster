@@ -1,0 +1,16 @@
+slug,stage,confidence,direction_2026,conclusion,revival_window,action,rules_fired
+bootcut_jeans,Rising,1.0,up,rising,,stock up,R2 > R4 > R11 > R17
+flare_jeans,Dormant,0.42,up,"dormant, never peaked: no revival to expect",,stock up,R1 > R8 > R15 > R16 > R17
+low_rise_jeans,Rising,0.68,up,rising,,stock up,R2 > R11 > R17
+skinny_jeans,Declining,0.65,flat,"faded, overdue: no revival expected soon",,hold,R2 > R3 > R7 > R16 > R19
+mom_jeans,Dormant,0.74,flat,"faded, overdue: no revival expected soon",,hold,R2 > R4 > R7 > R14 > R19
+jeggings,Dormant,0.9,flat,"faded, overdue: no revival expected soon",,hold,R2 > R3 > R7 > R14 > R19
+boyfriend_jeans,Declining,1.0,flat,"faded, overdue: no revival expected soon",,hold,R2 > R3 > R7 > R16 > R19
+wide_leg_jeans,Rising,0.58,up,rising,,stock up,R2 > R11 > R17
+straight_leg_jeans,Rising,0.68,up,rising,,stock up,R2 > R4 > R11 > R17
+baggy_jeans,Rising,1.0,up,rising,,stock up,R2 > R11 > R17
+high_waisted_jeans,Dormant,0.78,flat,"faded, overdue: no revival expected soon",,hold,R2 > R4 > R7 > R14 > R19
+barrel_jeans,Declining,0.33,up,stage unclear: watch,,stock up,R1 > R15 > R16 > R17
+cargo_jeans,Declining,1.0,up,"faded, revival expected",2026-09..2028-03,stock up,R2 > R4 > R6 > R9 > R13 > R17
+ripped_jeans,Dormant,1.0,flat,"faded, overdue: no revival expected soon",,hold,R2 > R4 > R7 > R14 > R19
+jeans,Dormant,0.35,flat,"dormant, never peaked: no revival to expect",,hold,R1 > R8 > R15 > R16 > R19
