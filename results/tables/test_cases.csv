@@ -1,0 +1,16 @@
+slug,cutoff,category,tests,stage,confidence,conclusion,forecast_direction,actual_direction,direction_correct,revival_window,actual_revival,revival_correct,rules_fired
+low_rise_jeans,2020-12,normal,"early-2000s style, long dormant, expected to return",Rising,1.0,rising,up,up,True,,,,R2 > R11 > R17
+flare_jeans,2020-12,normal,"early-2000s style, expected to return",Rising,1.0,rising,up,up,True,,,,R2 > R11 > R17
+bootcut_jeans,2020-12,normal,"mid-2000s style, expected to return",Dormant,1.0,"dormant, never peaked: no revival to expect",up,up,True,,,,R2 > R8 > R16 > R17
+skinny_jeans,2020-12,normal,"dominant 2010s style, expected to fade",Declining,1.0,"faded, overdue: no revival expected soon",flat,flat,True,,,True,R2 > R3 > R7 > R16 > R19
+straight_leg_jeans,2020-12,normal,rising style (best-selling fit in 2021),Rising,0.67,rising,up,up,True,,2021-10,False,R2 > R3 > R11 > R17
+wide_leg_jeans,2018-12,normal,rising style after skinny jeans,Rising,0.82,rising,up,up,True,,2025-10,False,R2 > R3 > R11 > R17
+mom_jeans,2018-12,normal,steady multi-year climb,Rising,0.45,stage unclear: watch,up,up,True,,,,R1 > R15 > R16 > R17
+baggy_jeans,2020-12,normal,rising style,Rising,1.0,rising,up,up,True,,,,R2 > R11 > R17
+jeggings,2015-12,normal,faded after an early-2010s peak,Rising,1.0,rising,up,down,False,,2017-11,False,R2 > R3 > R11 > R17
+boyfriend_jeans,2018-12,edge,"one long peak, then a fade",Rising,0.91,"rising, following last year's trend",down,flat,False,,,True,R2 > R3 > R16 > R18
+barrel_jeans,2020-12,edge,very new style: almost no history at the cutoff,Dormant,1.0,"dormant, never peaked: no revival to expect",up,up,True,,,,R2 > R8 > R16 > R17
+cargo_jeans,2018-12,edge,little history before its 2022 trend,Rising,0.91,revival in progress,up,up,True,2019-01..2020-12,2023-11,False,R2 > R4 > R5 > R9 > R11 > R17
+high_waisted_jeans,2015-12,edge,general cut that overlaps other styles,Rising,1.0,rising,up,up,True,,,True,R2 > R4 > R11 > R17
+jeans,2015-12,failure,"always-popular generic term, no cycle",Rising,1.0,rising,up,flat,False,,,,R2 > R11 > R17
+ripped_jeans,2020-12,failure,"a finish, not a cut: may follow other styles",Declining,1.0,"faded, revival expected",up,flat,False,2021-01..2021-04,,False,R2 > R4 > R6 > R9 > R17
