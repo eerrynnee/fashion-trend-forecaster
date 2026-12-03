@@ -4,7 +4,7 @@
 
 **Question.** Within Google Trends data from 2004 to 2025, do jeans styles rise, fade and come back, and can a system tell (a) where a style is in its lifecycle now, (b) which way it will move over the next 12 months, and (c) whether and when a faded style will return?
 
-The often-quoted "20-year fashion cycle" cannot be tested with Google Trends, which starts in 2004. We therefore measure what 22 years of data can show: the gap between one peak of a style and its next peak, and how styles take over from each other.
+We measure what 22 years of data can show: the gap between one peak of a style and its next peak, and how styles take over from each other.
 
 **Why AI and not a script.** A fixed formula ("a style returns N years after its peak") ignores the shape of each style's curve; it is our revival baseline. A lookup table cannot name the stage of a style at the current month, because a stage is only obvious in hindsight: at the top of a hill you do not yet know it is the top. The classifier must infer the stage from the past alone, by comparing the curve's recent shape with similar moments in other styles' histories. The rule base must then combine that stage with facts about the style's past to reach a forecast.
 
