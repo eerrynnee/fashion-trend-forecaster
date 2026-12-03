@@ -9,7 +9,7 @@ It combines two course areas:
 - **Pattern recognition (core technique):** a k-nearest-neighbours classifier written with numpy only (`src/knn.py`). It names a style's lifecycle stage (Rising, Peak, Declining, Dormant) from the shape of its curve so far.
 - **Expert system:** a forward-chaining rule base (`src/rules.py`). It combines the classifier's stage with cycle facts (past peaks, usual gap between peaks, recent trend) and produces a 12-month direction, an expected revival window, a business action, and the list of rules that fired as its explanation.
 
-See `docs/system_design.md` for how each part works, `docs/results_summary.md` for the results, and `docs/keyword_selection.md` for how the 15 styles were chosen.
+See `docs/system_design.md` for how each part works, `docs/results_summary.md` for the results.
 
 ## Setup
 
