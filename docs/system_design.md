@@ -60,7 +60,6 @@ Eight numbers per style-month, each computed from months up to and including tha
 
 Rows start in 2005-01 (a year of history is needed): 3,780 rows.
 
-**Change from the proposal.** The proposal listed `level`, `slope3` and `accel` instead of `year_level`, `range_pos` and `slope36`. In the 33-item version, the new set raised leave-one-item-out macro-F1 from 0.36 to 0.45. The new features describe a style's position within its own history and its slow trend, which is what separates Dormant from Rising and Declining.
 
 ## 5. k-NN classifier (`src/knn.py`), the core technique
 
