@@ -1,2 +1,4 @@
 comparison,items,months,agreement,kappa
 ericka vs rules,5,1320,0.706,0.539
+jomi vs rules,5,1320,0.894,0.818
+ericka vs jomi,5,1320,0.615,0.391

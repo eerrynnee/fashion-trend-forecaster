@@ -1,0 +1,28 @@
+slug,start,end,stage,notes
+bootcut_jeans,2004-01,2019-08,Dormant,a few hilltops rose above dormant but not significantly and dips back down
+bootcut_jeans,2019-09,2025-08,Rising,
+bootcut_jeans,2025-09,2025-12,Peak,end of data
+low_rise_jeans,2004-01,2005-02,Declining,
+low_rise_jeans,2005-03,2022-07,Dormant,
+low_rise_jeans,2022-08,2025-08,Rising,
+low_rise_jeans,2025-09,2025-12,Peak,end of data
+skinny_jeans,2004-01,2006-06,Dormant,
+skinny_jeans,2006-07,2009-06,Rising,
+skinny_jeans,2009-07,2010-01,Peak,
+skinny_jeans,2010-02,2011-04,Declining,
+skinny_jeans,2011-05,2012-06,Rising,
+skinny_jeans,2012-07,2013-01,Peak,
+skinny_jeans,2013-02,2014-05,Declining,
+skinny_jeans,2014-06,2015-08,Rising,
+skinny_jeans,2015-09,2017-11,Peak, several hilltops making it hard to decipher
+skinny_jeans,2017-12,2018-06,Declining,
+skinny_jeans,2018-07,2021-02,Rising,
+skinny_jeans,2021-03,2021-11,Peak,
+skinny_jeans,2021-12,2025-12,Declining,
+mom_jeans,2004-01,2017-01,Dormant,
+mom_jeans,2017-02,2020-08,Rising,
+mom_jeans,2020-09,2021-04,Peak,
+mom_jeans,2021-05,2025-12,Declining,
+wide_leg_jeans,2004-01,2021-02,Dormant,
+wide_leg_jeans,2021-03,2025-08,Rising,
+wide_leg_jeans,2025-09,2025-12,Peak,end of data
