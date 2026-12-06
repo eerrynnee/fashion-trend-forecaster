@@ -14,12 +14,12 @@ Values are monthly and relative (0–100): each file is scaled so its own highes
 | jeggings | jeggings | 2026-11-26 | Ericka |
 | boyfriend_jeans | boyfriend jeans | 2026-11-26 | Ericka |
 | jeans | jeans | 2026-11-26 | Ericka |
-| wide_leg_jeans | wide leg jeans | 2026-12-04 | [fill in] |
-| straight_leg_jeans | straight leg jeans | 2026-12-04 | [fill in] |
-| baggy_jeans | baggy jeans | 2026-12-04 | [fill in] |
-| high_waisted_jeans | high waisted jeans | 2026-12-04 | [fill in] |
-| barrel_jeans | barrel jeans | 2026-12-04 | [fill in] |
-| cargo_jeans | cargo jeans | 2026-12-04 | [fill in] |
-| ripped_jeans | ripped jeans | 2026-12-04 | [fill in] |
+| wide_leg_jeans | wide leg jeans | 2026-12-04 | [Jomi] |
+| straight_leg_jeans | straight leg jeans | 2026-12-04 | [Jomi] |
+| baggy_jeans | baggy jeans | 2026-12-04 | [Jomi] |
+| high_waisted_jeans | high waisted jeans | 2026-12-04 | [Jomi] |
+| barrel_jeans | barrel jeans | 2026-12-04 | [Jomi] |
+| cargo_jeans | cargo jeans | 2026-12-04 | [Jomi] |
+| ripped_jeans | ripped jeans | 2026-12-04 | [Jomi] |
 
 The 25 non-jeans items from the first version of the project (33 mixed fashion items) are kept, unused, in `data/archive_33_items/`.

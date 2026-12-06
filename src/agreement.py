@@ -21,7 +21,7 @@ def load_months(path):
     seg = pd.read_csv(path, dtype=str).fillna("")
     seg["stage"] = seg["stage"].str.strip()
     bad = set(seg["stage"]) - set(config.STAGES)
-    if bad: # this stops it early and counts typos as disagreements
+    if bad: # stop with an error if a stage name is misspelled
         raise ValueError(f"{path}: unknown stage name(s) {bad}. Use exactly {config.STAGES}")
     return segments_to_months(seg)
 

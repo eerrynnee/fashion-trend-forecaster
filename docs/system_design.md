@@ -20,7 +20,7 @@ We measure what 22 years of data can show: the gap between one peak of a style a
 
 ## 2. Data
 
-- **15 jeans styles**, each downloaded by hand from trends.google.com: one search term, Worldwide, custom range 2004-01-01 to 2025-12-31, All categories, Web Search. Monthly values, 264 months per style, 3,960 rows in total. How the styles were chosen: `docs/keyword_selection.md`.
+- **15 jeans styles**, each downloaded by hand from trends.google.com: one search term, Worldwide, custom range 2004-01-01 to 2025-12-31, All categories, Web Search. Monthly values, 264 months per style, 3,960 rows in total. How the styles were chosen: explained in the Written Report.
 - Plain "jeans" is a **control**: always popular, no cycle expected.
 - The range ends in December 2025 because the 2026 data jumped for every item at once in our first downloads (a measurement change, not fashion); including it would also make 2026 the 100 mark and squash every earlier month.
 - Google scales each download to its own maximum. Every feature is a ratio of the style's own values, so the scale does not matter, and cutting a series at a cutoff changes nothing.
