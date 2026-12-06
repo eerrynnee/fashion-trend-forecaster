@@ -76,3 +76,9 @@ results/figures/        every chart (generated)
 ## Data source
 
 Google Trends (trends.google.com): monthly interest, worldwide, all categories, web search, January 2004 to December 2025, one search term per download. Values are relative (0–100, each style scaled to its own maximum), not absolute search counts.
+
+## Contribution Log
+
+| Member | Contributions |
+| Jomi Cabanero | Downloaded csv data from Google Trends, hand-labelling overlap styles from the charts using the written rule guide, running, checking, and debugging the system pipeline for inconsistencies: namely the agreement.py, autolabel.py and load_data.py, helped with the drafting the k-NN architecture and rules of the labelling, lead the short report by writing the outline draft, and finalized content |
+| Ericka Torreon | Lead the coding: by initializing the environment and data collection, wrote the main k-NN algorithm and ruleset, wrote the forecaster algorithm and other helper module: backtest.py, cycles.py, demo,py, evalut_knn.py, features.py, plot_series.py.  Downloaded csv data from Google Trends, hand-labelled overlap styles from the charts using the written rule guide, wrote the conclusion and data tables in short report and checked for inconsistencies |
