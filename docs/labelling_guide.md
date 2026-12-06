@@ -1,4 +1,4 @@
-# Labelling Guide (v1.2)
+# Labelling Guide (v1.3)
 
 How we assign a lifecycle stage to every month of every item. The rules below are applied by code in `src/autolabel.py`, which produces `data/labels/labels.csv` for all 15 jeans styles. We also apply them by hand to the 5 overlap styles (skinny, mom, bootcut, wide leg and low rise jeans), separately, to check that the written rules are clear enough for people to agree with each other and with the code (`src/agreement.py`).
 
